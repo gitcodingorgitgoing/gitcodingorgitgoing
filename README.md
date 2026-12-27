@@ -14,16 +14,16 @@
       <p><a href="https://github.com/gitcodingorgitgoing/tagpad"><b>Get Tagpad →</b></a></p>
     </td>
     <td align="center" valign="top" width="33%">
-      <img src="images/note-drop.png" width="110" alt="Note Drop icon: a purple crystal arrowhead">
+      <a href="https://github.com/gitcodingorgitgoing/note-drop"><img src="images/note-drop.png" width="110" alt="Note Drop icon: a purple crystal arrowhead"></a>
       <h3>Note Drop</h3>
       <p>Drop in <code>.md</code> files and place them in the right vault folder.</p>
-      <p><i>Coming soon</i></p>
+      <p><a href="https://github.com/gitcodingorgitgoing/note-drop"><b>Get Note Drop →</b></a></p>
     </td>
     <td align="center" valign="top" width="33%">
-      <img src="images/md-viewer.png" width="110" alt="Markdown viewer icon: a stone magnifying glass with an eye">
+      <a href="https://github.com/gitcodingorgitgoing/markdown-viewer"><img src="images/md-viewer.png" width="110" alt="Markdown viewer icon: a stone magnifying glass with an eye"></a>
       <h3>Markdown viewer</h3>
       <p>Read <code>.md</code> files in tabs, styled with Obsidian themes.</p>
-      <p><i>Coming soon</i></p>
+      <p><a href="https://github.com/gitcodingorgitgoing/markdown-viewer"><b>Get Markdown viewer →</b></a></p>
     </td>
   </tr>
 </table>
