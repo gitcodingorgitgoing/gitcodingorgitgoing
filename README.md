@@ -1,0 +1,48 @@
+<p align="center">
+  <img src="images/banner.png" width="100%" alt="Paulo A Gonzalez, carved into a chipped stone slab with purple crystals growing from the top">
+</p>
+
+<h3 align="center">I make small, one-file tools for Markdown and Obsidian.</h3>
+<p align="center">No install. Open the file in your browser and go.</p>
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="33%">
+      <a href="https://github.com/gitcodingorgitgoing/tagpad"><img src="images/tagpad.png" width="110" alt="Tagpad icon: a stone tag carved with a hash"></a>
+      <h3>Tagpad</h3>
+      <p>A notepad that turns every <code>#tag</code> you type into a clickable pill.</p>
+      <p><a href="https://github.com/gitcodingorgitgoing/tagpad"><b>Get Tagpad →</b></a></p>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <img src="images/note-drop.png" width="110" alt="Note Drop icon: a purple crystal arrowhead">
+      <h3>Note Drop</h3>
+      <p>Drop in <code>.md</code> files and place them in the right vault folder.</p>
+      <p><i>Coming soon</i></p>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <img src="images/md-viewer.png" width="110" alt="Markdown viewer icon: a stone magnifying glass with an eye">
+      <h3>Markdown viewer</h3>
+      <p>Read <code>.md</code> files in tabs, styled with Obsidian themes.</p>
+      <p><i>Coming soon</i></p>
+    </td>
+  </tr>
+</table>
+
+<h3>What I work with</h3>
+
+- **Obsidian:** I'm a power user. I work in it heavily, with many plugins, themes and Python scripts.
+- **Claude:** I use it inside Obsidian and to build separate tools for Obsidian, like the ones above.
+- **Web:** HTML, CSS and responsive design.
+- **Programming basics:** I studied *How to Design Programs* (HtDP) and parts of *Structure and Interpretation of Computer Programs* (SICP), using Racket.
+
+<h3>Learning projects</h3>
+
+| Project | What it is | Made with |
+| --- | --- | --- |
+| [Landing page](https://github.com/gitcodingorgitgoing/OdinLandingpage.github.io) | A page built from an Odin Project design. [See it live](https://gitcodingorgitgoing.github.io/OdinLandingpage.github.io/) | HTML, CSS |
+| [Recipe site](https://github.com/gitcodingorgitgoing/odin-recipes-) | A small site with three recipes. [See it live](https://gitcodingorgitgoing.github.io/odin-recipes-/) | HTML |
+| [Max Profit Calculator](https://github.com/gitcodingorgitgoing/Max-Profit-Calculator-) | Compares ticket prices and attendance to find the highest profit | Racket |
+
+<p align="center">
+  Found a tool useful? <a href="https://buymeacoffee.com/spiderdum9d">Buy me a coffee</a>
+</p>
