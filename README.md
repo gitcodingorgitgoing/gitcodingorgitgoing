@@ -7,6 +7,14 @@
 
 <table>
   <tr>
+    <td align="center" valign="top" colspan="3">
+      <a href="https://github.com/gitcodingorgitgoing/workbench"><img src="images/workbench.png" width="150" alt="Workbench icon: a purple note on a chipped stone bench"></a>
+      <h3>Workbench</h3>
+      <p><b>New.</b> One note on the bench, and three tools beside it: read, write and place.</p>
+      <p><a href="https://github.com/gitcodingorgitgoing/workbench"><b>Get Workbench →</b></a></p>
+    </td>
+  </tr>
+  <tr>
     <td align="center" valign="top" width="33%">
       <a href="https://github.com/gitcodingorgitgoing/tagpad"><img src="images/tagpad.png" width="110" alt="Tagpad icon: a stone tag carved with a hash"></a>
       <h3>Tagpad</h3>
