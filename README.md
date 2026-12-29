@@ -34,6 +34,14 @@
       <p><a href="https://github.com/gitcodingorgitgoing/markdown-viewer"><b>Get Markdown viewer →</b></a></p>
     </td>
   </tr>
+  <tr>
+    <td align="center" valign="top" colspan="3">
+      <a href="https://github.com/gitcodingorgitgoing/obsidian-fortress"><img src="images/obsidian-fortress.png" width="110" alt="Obsidian Fortress icon: a stone fortress guarding a purple crystal"></a>
+      <h3>Obsidian Fortress</h3>
+      <p><b>New.</b> See how well your Obsidian vault is protected from Claude Code. For Windows, with Python.</p>
+      <p><a href="https://github.com/gitcodingorgitgoing/obsidian-fortress"><b>Get Obsidian Fortress →</b></a></p>
+    </td>
+  </tr>
 </table>
 
 <h3>What I work with</h3>
