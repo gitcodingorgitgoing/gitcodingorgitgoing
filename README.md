@@ -60,5 +60,5 @@
 | [Max Profit Calculator](https://github.com/gitcodingorgitgoing/Max-Profit-Calculator-) | Compares ticket prices and attendance to find the highest profit | Racket |
 
 <p align="center">
-  Found a tool useful? <a href="https://buymeacoffee.com/spiderdum9d">Buy me a coffee</a>
+  Found a tool useful? <a href="https://buymeacoffee.com/spiderdum9d">Buy me a coffee</a> or <a href="https://github.com/sponsors/gitcodingorgitgoing">sponsor me on GitHub</a>
 </p>
