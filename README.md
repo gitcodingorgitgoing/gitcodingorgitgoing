@@ -42,6 +42,14 @@
       <p><a href="https://github.com/gitcodingorgitgoing/obsidian-fortress"><b>Get Obsidian Fortress →</b></a></p>
     </td>
   </tr>
+  <tr>
+    <td align="center" valign="top" colspan="3">
+      <a href="https://github.com/gitcodingorgitgoing/halfway"><img src="images/halfway.png" width="110" alt="Halfway icon: a paper person waving from a cliff on blue card"></a>
+      <h3>Halfway</h3>
+      <p><b>New.</b> Write to the people you already have, then go and see them. Every letter is plain Markdown.</p>
+      <p><a href="https://github.com/gitcodingorgitgoing/halfway"><b>Get Halfway →</b></a></p>
+    </td>
+  </tr>
 </table>
 
 <h3>What I work with</h3>
