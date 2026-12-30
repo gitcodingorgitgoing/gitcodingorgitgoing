@@ -50,6 +50,14 @@
       <p><a href="https://github.com/gitcodingorgitgoing/halfway"><b>Get Halfway →</b></a></p>
     </td>
   </tr>
+  <tr>
+    <td align="center" valign="top" colspan="3">
+      <a href="https://github.com/gitcodingorgitgoing/house-copy"><img src="images/house-copy.png" width="110" alt="House Copy icon: a cream receipt with a blue copy underneath"></a>
+      <h3>House Copy (beta)</h3>
+      <p>One night at a table, and the two receipts it leaves. A short interactive story.</p>
+      <p><a href="https://github.com/gitcodingorgitgoing/house-copy"><b>Try House Copy →</b></a></p>
+    </td>
+  </tr>
 </table>
 
 <h3>What I work with</h3>
