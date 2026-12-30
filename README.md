@@ -58,6 +58,14 @@
       <p><a href="https://github.com/gitcodingorgitgoing/house-copy"><b>Try House Copy →</b></a></p>
     </td>
   </tr>
+  <tr>
+    <td align="center" valign="top" colspan="3">
+      <a href="https://github.com/gitcodingorgitgoing/same-ink"><img src="images/same-ink.png" width="110" alt="Same Ink icon: a drop of ink with two pale, angry eyes"></a>
+      <h3>Same Ink</h3>
+      <p><b>New.</b> Pour a monster out of ink, then write until it runs dry. A writing game, saved as plain Markdown.</p>
+      <p><a href="https://github.com/gitcodingorgitgoing/same-ink"><b>Get Same Ink →</b></a></p>
+    </td>
+  </tr>
 </table>
 
 <h3>What I work with</h3>
