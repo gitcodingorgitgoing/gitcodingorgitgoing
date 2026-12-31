@@ -66,6 +66,14 @@
       <p><a href="https://github.com/gitcodingorgitgoing/same-ink"><b>Get Same Ink →</b></a></p>
     </td>
   </tr>
+  <tr>
+    <td align="center" valign="top" colspan="3">
+      <a href="https://github.com/gitcodingorgitgoing/still-there"><img src="images/still-there.png" width="110" alt="Still There icon: a lit doorway under a heavy stone beam"></a>
+      <h3>Still There</h3>
+      <p><b>New.</b> One loud party, then ten quiet Tuesdays to hold up the doors you opened. A story game that writes down what you did.</p>
+      <p><a href="https://github.com/gitcodingorgitgoing/still-there"><b>Get Still There →</b></a></p>
+    </td>
+  </tr>
 </table>
 
 <h3>What I work with</h3>
