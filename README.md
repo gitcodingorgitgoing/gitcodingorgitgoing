@@ -74,6 +74,14 @@
       <p><a href="https://github.com/gitcodingorgitgoing/still-there"><b>Get Still There →</b></a></p>
     </td>
   </tr>
+  <tr>
+    <td align="center" valign="top" colspan="3">
+      <a href="https://github.com/gitcodingorgitgoing/outfall"><img src="images/outfall.png" width="110" alt="Outfall icon: an open manhole cover under a red moon"></a>
+      <h3>Outfall</h3>
+      <p><b>New.</b> Drop a day down a manhole, then follow it through the sewer and the phone. A short interactive story.</p>
+      <p><a href="https://github.com/gitcodingorgitgoing/outfall"><b>Get Outfall →</b></a></p>
+    </td>
+  </tr>
 </table>
 
 <h3>What I work with</h3>
